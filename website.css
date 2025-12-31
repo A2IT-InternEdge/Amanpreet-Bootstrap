@@ -61,6 +61,11 @@
   max-width: 400px;    
   height: auto;         
   border-radius: 20px;
+  transition: transform 0.3s ease;
+}
+.gimg:hover{
+    transform: scale(1.1);
+    cursor: pointer;
 }
 
 
@@ -191,5 +196,47 @@ html {
 .car p{
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 20px;
+}
+.footer-text a{
+color:black;
+text-decoration: none;
+transform: transition 0.3s ease;
+}
+.footer-text a:hover{
+  color:#c96009;
+  text-decoration: underline;
+ transform: scale(1.1);
+}
+
+.footer-text1{
+    font-size: 18px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.footer-text1:hover{
+    text-decoration: underline;
+    color: #c96009;
+    cursor: pointer;
+}
+.phone-link {
+  color: inherit;        
+  text-decoration: none; 
+  font-weight: 500;
+}
+
+.phone-link:hover {
+  color: #c97f43;      
+}
+.footer-text2{
+    font-size: 18px;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+.email-link{
+  text-decoration: none;
+  color: black;
+}
+.email-link:hover {
+  color: #c97f43;              
+  text-decoration: underline; 
 }
 
